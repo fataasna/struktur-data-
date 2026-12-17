@@ -1,0 +1,28 @@
+# depslib dependency file v1.0
+1796121259 source:c:\users\farin fanani\documents\file farin\kuliah\semester 3\struktur data\praktikum\program\tubesstrukturdata\lomba.cpp
+	"lomba.h"
+
+1796121251 c:\users\farin fanani\documents\file farin\kuliah\semester 3\struktur data\praktikum\program\tubesstrukturdata\lomba.h
+	<iostream>
+	<string>
+
+1796121295 source:c:\users\farin fanani\documents\file farin\kuliah\semester 3\struktur data\praktikum\program\tubesstrukturdata\main.cpp
+	<iostream>
+	"peserta.h"
+	"lomba.h"
+	"relasi.h"
+
+1796121230 c:\users\farin fanani\documents\file farin\kuliah\semester 3\struktur data\praktikum\program\tubesstrukturdata\peserta.h
+	<iostream>
+	<string>
+
+1796121270 c:\users\farin fanani\documents\file farin\kuliah\semester 3\struktur data\praktikum\program\tubesstrukturdata\relasi.h
+	"peserta.h"
+	"lomba.h"
+
+1796121240 source:c:\users\farin fanani\documents\file farin\kuliah\semester 3\struktur data\praktikum\program\tubesstrukturdata\peserta.cpp
+	"peserta.h"
+
+1796121282 source:c:\users\farin fanani\documents\file farin\kuliah\semester 3\struktur data\praktikum\program\tubesstrukturdata\relasi.cpp
+	"relasi.h"
+
